@@ -1,0 +1,32 @@
+{
+  "endpoint": {
+    "url": "http://localhost:8000",
+    "endpoint_type": "openai",
+    "streaming": true
+  },
+  "input": {
+    "input_file": "./generated_questions/genai_perf_payload.json",
+    "input_file_type": "json"
+  },
+  "profiling": {
+    "concurrency": 10,
+    "request_rate": 50.0,
+    "measurement_interval": 60,
+    "stability_percentage": 5.0
+  },
+  "output": {
+    "artifact_dir": "./genai_perf_results",
+    "generate_plots": true,
+    "profile_export_file": "rag_pipeline_profile.json"
+  },
+  "tokenizer": {
+    "tokenizer": "gpt2",
+    "tokenizer_revision": "main",
+    "tokenizer_trust_remote_code": false
+  },
+  "profiling_options": {
+    "warmup_request_count": 10,
+    "measurement_interval": 60,
+    "stability_percentage": 5.0
+  }
+}

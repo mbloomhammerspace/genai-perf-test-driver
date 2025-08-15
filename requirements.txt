@@ -1,0 +1,16 @@
+genai-perf
+openai
+requests
+python-dotenv
+pandas
+numpy
+tqdm
+aiohttp
+asyncio
+jsonlines
+pypdf2
+beautifulsoup4
+lxml
+transformers
+torch
+datasets
